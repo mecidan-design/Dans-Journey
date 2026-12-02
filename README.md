@@ -6,4 +6,4 @@ the videos and write sentences about each stop.
 
 Open it: https://mecidan-design.github.io/Dans-Journey/
 
-Copyright Prof Dan M. Mecikovsky
+Created by Prof. Dan Mecikovsky
